@@ -2,8 +2,7 @@
 
 # Raghav Gali
 
-AI/ML engineer building LLM applications, multi-agent systems, and healthcare AI.
-Recently completed my MS in Data Science at Northeastern University (GPA 3.9).
+AI/ML engineer building ML/LLM applications, RAG systems and multi-agent harnesses.
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Raghavgali&color=4F46E5&style=flat&label=Profile+Views)](https://github.com/Raghavgali)
 [![Open to Work](https://img.shields.io/badge/Open%20to-AI%2FML%20%26%20DS%20roles-4F46E5?style=flat)](https://www.linkedin.com/in/raghavgali/)
